@@ -117,6 +117,9 @@ All open-source tools are sorted descending by GitHub star popularity. Each proj
 15. **[bricks-cloud/BricksLLM](https://github.com/bricks-cloud/BricksLLM)** [![GitHub_Stars](https://img.shields.io/github/stars/bricks-cloud/BricksLLM?style=social&color=white)](https://github.com/bricks-cloud/BricksLLM/stargazers) 🧱  
     Enterprise-grade cloud-native API gateway written in Go that helps DevOps teams monitor and impose hard spending limits, cost rate ceilings, and RBAC policies per API key.
 
+16. **[ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    MIT-licensed, self-hosted AI API gateway and token relay written in Go and React. Meters token usage per customer key, places a balance hold before each request and settles the actual usage against a prepaid balance, with per-model and per-group pricing and RPM/TPM rate limits.
+
 ---
 
 ### 🖥️ Local Coding-Agent Quota & CLI Usage Monitors
